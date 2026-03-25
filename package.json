@@ -1,17 +1,14 @@
 {
-  "name": "backend",
+  "name": "iptv-proxy",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "IPTV Proxy Server",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1",
-    "node-fetch": "^2.7.0"
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
   }
 }
